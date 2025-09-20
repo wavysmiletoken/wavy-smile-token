@@ -241,9 +241,9 @@ const HomePage = () => {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-slate-800 mb-4">Why Choose SMILE?</h2>
+            <h2 className="text-3xl font-bold text-slate-800 mb-4">Why Choose WST?</h2>
             <p className="text-slate-600 max-w-2xl mx-auto">
-              SMILE Token isn't just another meme coin. It's built with innovative features that reward our community.
+              Wavy Smile Token is 100% community-owned, fair launched on pump.fun with zero team allocation.
             </p>
           </div>
 

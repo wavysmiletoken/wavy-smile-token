@@ -149,9 +149,9 @@ const Navigation = () => {
                 
                 <Button 
                   size="sm"
-                  className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white"
+                  className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white"
                 >
-                  Buy SMILE
+                  Buy WST
                 </Button>
               </div>
             </div>

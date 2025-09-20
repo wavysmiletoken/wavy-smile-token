@@ -30,7 +30,7 @@ const Navigation = () => {
 
   const navItems = [
     { path: '/', label: 'Home' },
-    { path: '/buy', label: 'Buy SMILE' },
+    { path: '/buy', label: 'Buy WST' },
     { path: '/tokenomics', label: 'Tokenomics' },
     { path: '/roadmap', label: 'Roadmap' },
   ];

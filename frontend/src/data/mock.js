@@ -22,46 +22,46 @@ export const tokenomics = [
 export const roadmap = [
   {
     phase: "Phase 1",
-    title: "Launch & Community Building",
+    title: "Fair Launch on Pump.fun",
     status: "completed",
     items: [
-      "Token Launch",
-      "Website Launch",
-      "Social Media Setup",
-      "Initial Marketing Campaign"
+      "Fair Launch on pump.fun",
+      "Community Formation",
+      "Organic Growth Start",
+      "First Holders Join"
     ]
   },
   {
     phase: "Phase 2", 
-    title: "Exchange Listings",
+    title: "Community Building",
     status: "current",
     items: [
-      "DEX Listings",
-      "CMC & CoinGecko Listing",
-      "Community Growth to 10K",
-      "First CEX Listing"
+      "Telegram Community 10K+",
+      "Twitter Growth Campaign",
+      "Community-driven Marketing",
+      "Meme Creation Contest"
     ]
   },
   {
     phase: "Phase 3",
-    title: "Ecosystem Development",
+    title: "Major Exchange Listings",
     status: "upcoming",
     items: [
-      "SMILE NFT Collection",
-      "Staking Platform",
-      "Mobile App",
-      "Major Exchange Listings"
+      "Raydium Listing",
+      "Gate.io Application",
+      "Community Vote Initiatives",
+      "WST Utility Development"
     ]
   },
   {
     phase: "Phase 4",
-    title: "Global Expansion",
+    title: "Ecosystem Expansion",
     status: "upcoming",
     items: [
+      "WST DAO Formation",
+      "Community Treasury",
       "Multi-chain Bridge",
-      "Metaverse Integration",
-      "SMILE DeFi Platform",
-      "1 Million Holders"
+      "100K Holders Milestone"
     ]
   }
 ];

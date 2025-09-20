@@ -16,11 +16,7 @@ export const tokenData = {
 };
 
 export const tokenomics = [
-  { category: "Public Sale", percentage: 40, color: "bg-blue-500" },
-  { category: "Liquidity Pool", percentage: 30, color: "bg-green-500" },
-  { category: "Marketing", percentage: 15, color: "bg-purple-500" },
-  { category: "Team", percentage: 10, color: "bg-orange-500" },
-  { category: "Community Rewards", percentage: 5, color: "bg-pink-500" }
+  { category: "Community Launch", percentage: 100, color: "bg-green-500", description: "Fair launch on pump.fun" }
 ];
 
 export const roadmap = [

@@ -54,8 +54,8 @@ const Navigation = () => {
               />
             </div>
             <div>
-              <span className="text-xl font-bold text-slate-800">SMILE Token</span>
-              <div className="text-xs text-slate-500">The Happiest Token</div>
+              <span className="text-xl font-bold text-slate-800">Wavy Smile Token</span>
+              <div className="text-xs text-slate-500">Fair Launch • 100% Community</div>
             </div>
           </Link>
 

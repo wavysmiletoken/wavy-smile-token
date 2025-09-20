@@ -51,13 +51,13 @@ const Tokenomics = () => {
           </div>
         </div>
 
-        <div className="mt-8 p-4 bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl">
-          <h4 className="font-bold text-slate-800 mb-2">Key Features:</h4>
+        <div className="mt-8 p-4 bg-gradient-to-r from-green-50 to-blue-50 rounded-xl">
+          <h4 className="font-bold text-slate-800 mb-2">Fair Launch Features:</h4>
           <ul className="text-sm text-slate-700 space-y-1">
-            <li>• 2% Auto-burn on every transaction</li>
-            <li>• 3% Reflection rewards to holders</li>
-            <li>• Locked liquidity for 2 years</li>
-            <li>• Team tokens vested for 12 months</li>
+            <li>• ✅ 100% Fair Launch on pump.fun</li>
+            <li>• ✅ Zero team allocation</li>
+            <li>• ✅ No presale, no private investors</li>
+            <li>• ✅ Community-driven from day one</li>
           </ul>
         </div>
       </CardContent>

@@ -91,21 +91,21 @@ export const features = [
 
 export const teamMembers = [
   {
-    name: "Smiley Sam",
-    role: "Founder & CEO",
-    bio: "Crypto enthusiast since 2010, meme lord extraordinaire",
+    name: "WavyAnon",
+    role: "Community Founder",
+    bio: "Anonymous community member who initiated the fair launch",
     avatar: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
   },
   {
-    name: "Happy Hannah",
-    role: "Marketing Director", 
-    bio: "Social media guru, community builder, happiness spreader",
+    name: "SmileBuilder",
+    role: "Community Marketing",
+    bio: "Volunteer marketing lead, spreading wavy vibes organically",
     avatar: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
   },
   {
-    name: "Jolly Joe",
-    role: "Lead Developer",
-    bio: "Blockchain wizard, smart contract architect, coffee addict",
+    name: "WaveDev",
+    role: "Community Developer",
+    bio: "Community volunteer maintaining website and tools",
     avatar: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
   }
 ];

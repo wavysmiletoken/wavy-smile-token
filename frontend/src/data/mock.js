@@ -118,12 +118,12 @@ export const socialLinks = [
 ];
 
 export const partnerships = [
-  "CoinMarketCap",
-  "CoinGecko", 
-  "DexTools",
-  "Uniswap",
-  "PancakeSwap",
-  "Trust Wallet"
+  "pump.fun",
+  "Solana",
+  "Phantom Wallet",
+  "Solflare",
+  "Jupiter DEX",
+  "Birdeye"
 ];
 
 export const priceHistory = [

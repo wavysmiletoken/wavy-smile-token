@@ -26,7 +26,7 @@ const Tokenomics = () => {
                       alt="SMILE Token"
                       className="w-20 h-20 mx-auto mb-2"
                     />
-                    <p className="text-lg font-bold text-slate-800">100B</p>
+                    <p className="text-lg font-bold text-slate-800">1B</p>
                     <p className="text-sm text-slate-600">Total Supply</p>
                   </div>
                 </div>

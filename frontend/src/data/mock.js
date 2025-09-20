@@ -111,10 +111,10 @@ export const teamMembers = [
 ];
 
 export const socialLinks = [
-  { platform: "Twitter", url: "https://twitter.com/smiletoken", followers: "50.2K" },
-  { platform: "Telegram", url: "https://t.me/smiletoken", members: "25.8K" },
-  { platform: "Discord", url: "https://discord.gg/smiletoken", members: "15.3K" },
-  { platform: "Reddit", url: "https://reddit.com/r/smiletoken", members: "8.7K" }
+  { platform: "Twitter", url: "https://twitter.com/wavysmiletoken", followers: "8.2K" },
+  { platform: "Telegram", url: "https://t.me/wavysmiletoken", members: "12.5K" },
+  { platform: "Discord", url: "https://discord.gg/wavysmiletoken", members: "3.1K" },
+  { platform: "Reddit", url: "https://reddit.com/r/wavysmiletoken", members: "1.8K" }
 ];
 
 export const partnerships = [

@@ -80,20 +80,8 @@ const Navigation = () => {
             })}
           </div>
 
-          {/* Contract Address & Buy Button */}
-          <div className="hidden md:flex items-center space-x-4">
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={copyContract}
-              className="flex items-center space-x-2 border-slate-300 text-slate-700 hover:bg-slate-50"
-            >
-              <Copy className="w-3 h-3" />
-              <span className="font-mono text-xs">
-                {tokenData.contractAddress.slice(0, 6)}...{tokenData.contractAddress.slice(-4)}
-              </span>
-            </Button>
-            
+          {/* Buy Button */}
+          <div className="hidden md:flex items-center">
             <Button 
               size="sm"
               className="bg-gradient-to-r from-green-600 to-blue-600 hover:from-green-700 hover:to-blue-700 text-white font-semibold"

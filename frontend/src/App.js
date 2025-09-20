@@ -369,8 +369,8 @@ const BuyPage = () => {
     <div className="min-h-screen bg-slate-50 py-16">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold text-slate-800 mb-4">Buy SMILE Token</h1>
-          <p className="text-slate-600">Multiple ways to get your SMILE tokens</p>
+          <h1 className="text-4xl font-bold text-slate-800 mb-4">Buy Wavy Smile Token</h1>
+          <p className="text-slate-600">Get your WST tokens directly from pump.fun</p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">

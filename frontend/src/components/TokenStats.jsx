@@ -14,25 +14,25 @@ const TokenStats = () => {
       color: "text-green-600"
     },
     {
-      label: "Market Cap",
-      value: tokenData.marketCap,
-      subtitle: "Fully Diluted",
+      label: "Supply",
+      value: "1B WST",
+      subtitle: "Total Supply",
       icon: Coins,
       color: "text-blue-600"
     },
     {
       label: "Holders",
       value: tokenData.holders,
-      subtitle: "Diamond Hands",
+      subtitle: "Community Strong",
       icon: Users,
       color: "text-purple-600"
     },
     {
-      label: "Burned",
-      value: "42B SMILE",
-      subtitle: "Tokens Burned",
+      label: "Fair Launch",
+      value: "pump.fun",
+      subtitle: "100% Community",
       icon: Flame,
-      color: "text-red-600"
+      color: "text-green-600"
     }
   ];
 

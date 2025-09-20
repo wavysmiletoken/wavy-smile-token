@@ -172,7 +172,7 @@ const HomePage = () => {
             <div className="inline-flex items-center justify-center w-32 h-32 rounded-full bg-white shadow-xl mb-8 p-4">
               <img 
                 src={tokenData.logo}
-                alt="SMILE Token"
+                alt="Wavy Smile Token"
                 className="w-full h-full object-contain"
               />
             </div>

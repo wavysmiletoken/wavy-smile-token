@@ -375,18 +375,18 @@ const BuyPage = () => {
 
         <div className="grid md:grid-cols-2 gap-8">
           <Card className="bg-white shadow-lg border-0 rounded-2xl overflow-hidden">
-            <CardHeader className="bg-gradient-to-r from-blue-50 to-purple-50 border-b">
-              <CardTitle className="text-slate-800">Via DEX (Recommended)</CardTitle>
+            <CardHeader className="bg-gradient-to-r from-green-50 to-blue-50 border-b">
+              <CardTitle className="text-slate-800">Buy on pump.fun (Original Launch)</CardTitle>
             </CardHeader>
             <CardContent className="p-6">
               <div className="space-y-4">
-                <p className="text-slate-600">Trade directly on decentralized exchanges</p>
+                <p className="text-slate-600">Trade on the original launch platform</p>
                 <div className="space-y-3">
-                  <Button className="w-full bg-pink-500 hover:bg-pink-600 text-white">
-                    Buy on Uniswap
+                  <Button className="w-full bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white">
+                    Buy on pump.fun
                   </Button>
-                  <Button className="w-full bg-yellow-500 hover:bg-yellow-600 text-white">
-                    Buy on PancakeSwap
+                  <Button className="w-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white">
+                    Buy on Jupiter
                   </Button>
                 </div>
               </div>
@@ -394,18 +394,18 @@ const BuyPage = () => {
           </Card>
 
           <Card className="bg-white shadow-lg border-0 rounded-2xl overflow-hidden">
-            <CardHeader className="bg-gradient-to-r from-green-50 to-blue-50 border-b">
-              <CardTitle className="text-slate-800">Via CEX</CardTitle>
+            <CardHeader className="bg-gradient-to-r from-orange-50 to-red-50 border-b">
+              <CardTitle className="text-slate-800">Coming Soon</CardTitle>
             </CardHeader>
             <CardContent className="p-6">
               <div className="space-y-4">
-                <p className="text-slate-600">Buy from centralized exchanges</p>
+                <p className="text-slate-600">More platforms coming as we grow</p>
                 <div className="space-y-3">
                   <Button variant="outline" className="w-full" disabled>
-                    Binance (Coming Soon)
+                    Raydium (Coming Soon)
                   </Button>
                   <Button variant="outline" className="w-full" disabled>
-                    Coinbase (Coming Soon)
+                    Gate.io (Community Vote)
                   </Button>
                 </div>
               </div>

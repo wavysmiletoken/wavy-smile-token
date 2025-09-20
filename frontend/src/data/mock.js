@@ -1,17 +1,18 @@
-// Mock data for SMILE Token meme coin
+// Mock data for Wavy Smile Token meme coin
 export const tokenData = {
-  name: "SMILE Token",
-  symbol: "SMILE",
-  tagline: "The Happiest Token in Crypto",
-  description: "SMILE Token brings joy and profits to the crypto world. Built on pure happiness and diamond hands energy!",
-  price: "$0.000421",
-  marketCap: "$42.1M",
-  change24h: "+420.69%",
-  holders: "69,420",
-  totalSupply: "100,000,000,000",
-  burned: "42,000,000,000",
-  contractAddress: "0x1234567890abcdef1234567890abcdef12345678",
-  logo: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
+  name: "Wavy Smile Token",
+  symbol: "WST",
+  tagline: "Fair Launched on Pump.fun • 100% Community Owned",
+  description: "Wavy Smile Token launched fair on pump.fun with zero team allocation. Built by the community, for the community!",
+  price: "$0.00187",
+  marketCap: "$1.87M",
+  change24h: "+542.30%",
+  holders: "12,420",
+  totalSupply: "1,000,000,000",
+  burned: "0",
+  contractAddress: "0xWST4567890abcdef1234567890abcdef12345678",
+  logo: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png",
+  launchPlatform: "pump.fun"
 };
 
 export const tokenomics = [

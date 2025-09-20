@@ -178,7 +178,7 @@ const HomePage = () => {
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold text-slate-800 mb-6">
-              SMILE Token
+              Wavy Smile Token
             </h1>
             
             <p className="text-2xl text-slate-600 mb-4 max-w-3xl mx-auto">

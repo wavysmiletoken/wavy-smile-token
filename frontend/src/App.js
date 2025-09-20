@@ -377,18 +377,11 @@ const BuyPage = () => {
         <Card className="mt-8 bg-white shadow-lg border-0 rounded-2xl overflow-hidden">
           <CardContent className="p-6">
             <h3 className="text-lg font-bold text-slate-800 mb-4">Contract Address</h3>
-            <div className="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl">
-              <code className="flex-1 font-mono text-sm text-slate-700">{tokenData.contractAddress}</code>
-              <Button 
-                size="sm" 
-                variant="outline"
-                onClick={() => {
-                  navigator.clipboard.writeText(tokenData.contractAddress);
-                  alert('Contract address copied!');
-                }}
-              >
-                <Copy className="w-4 h-4" />
-              </Button>
+            <div className="flex items-center justify-center p-8 bg-slate-50 rounded-xl">
+              <div className="text-center">
+                <p className="text-4xl font-bold text-slate-600 mb-2">SOON</p>
+                <p className="text-sm text-slate-500">Contract will be available soon</p>
+              </div>
             </div>
           </CardContent>
         </Card>

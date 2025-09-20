@@ -192,10 +192,10 @@ const HomePage = () => {
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-12">
               <Button 
                 size="lg"
-                className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-4 text-lg font-semibold rounded-xl"
+                className="bg-gradient-to-r from-green-600 to-blue-600 hover:from-green-700 hover:to-blue-700 text-white px-8 py-4 text-lg font-semibold rounded-xl"
               >
                 <TrendingUp className="w-5 h-5 mr-2" />
-                Buy SMILE Token
+                Buy WST on pump.fun
               </Button>
               
               <Button 

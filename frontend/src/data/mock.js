@@ -1,113 +1,140 @@
-// Mock data for crypto meme app
-export const mockMemes = [
-  {
-    id: 1,
-    title: "To the Moon!",
-    text: "When you buy the dip and it keeps dipping",
-    character: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png",
-    mood: "confused",
-    likes: 1245,
-    comments: 89,
-    shares: 234,
-    created: "2025-01-08T10:30:00Z",
-    author: "CryptoKing",
-    tags: ["btc", "dip", "hodl"]
-  },
-  {
-    id: 2,
-    title: "Diamond Hands",
-    text: "Me holding through the crash",
-    character: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png",
-    mood: "determined",
-    likes: 2341,
-    comments: 156,
-    shares: 445,
-    created: "2025-01-08T09:15:00Z",
-    author: "DiamondHands",
-    tags: ["hodl", "diamond", "strong"]
-  },
-  {
-    id: 3,
-    title: "Profit Time",
-    text: "When your memecoin finally pumps",
-    character: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png",
-    mood: "happy",
-    likes: 3456,
-    comments: 278,
-    shares: 567,
-    created: "2025-01-08T08:45:00Z",
-    author: "MemeTrader",
-    tags: ["pump", "profit", "moon"]
-  }
-];
-
-export const mockTrendingCoins = [
-  {
-    symbol: "PEPE",
-    name: "Pepe",
-    price: "$0.0000187",
-    change24h: "+23.45%",
-    marketCap: "$7.8B",
-    memeScore: 95
-  },
-  {
-    symbol: "DOGE",
-    name: "Dogecoin", 
-    price: "$0.3421",
-    change24h: "+12.67%",
-    marketCap: "$49.2B",
-    memeScore: 88
-  },
-  {
-    symbol: "SHIB",
-    name: "Shiba Inu",
-    price: "$0.0000245",
-    change24h: "-5.23%",
-    marketCap: "$14.5B",
-    memeScore: 82
-  },
-  {
-    symbol: "BONK",
-    name: "Bonk",
-    price: "$0.0000421",
-    change24h: "+45.78%",
-    marketCap: "$2.8B",
-    memeScore: 76
-  }
-];
-
-export const mockUser = {
-  username: "CryptoMemer",
-  avatar: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png",
-  memesCreated: 47,
-  totalLikes: 12543,
-  followers: 1234,
-  following: 567
+// Mock data for SMILE Token meme coin
+export const tokenData = {
+  name: "SMILE Token",
+  symbol: "SMILE",
+  tagline: "The Happiest Token in Crypto",
+  description: "SMILE Token brings joy and profits to the crypto world. Built on pure happiness and diamond hands energy!",
+  price: "$0.000421",
+  marketCap: "$42.1M",
+  change24h: "+420.69%",
+  holders: "69,420",
+  totalSupply: "100,000,000,000",
+  burned: "42,000,000,000",
+  contractAddress: "0x1234567890abcdef1234567890abcdef12345678",
+  logo: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
 };
 
-export const mockTemplates = [
+export const tokenomics = [
+  { category: "Public Sale", percentage: 40, color: "bg-blue-500" },
+  { category: "Liquidity Pool", percentage: 30, color: "bg-green-500" },
+  { category: "Marketing", percentage: 15, color: "bg-purple-500" },
+  { category: "Team", percentage: 10, color: "bg-orange-500" },
+  { category: "Community Rewards", percentage: 5, color: "bg-pink-500" }
+];
+
+export const roadmap = [
   {
-    id: 1,
-    name: "Confused Face",
-    description: "Perfect for market confusion moments",
-    character: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png",
-    mood: "confused",
-    uses: 15420
+    phase: "Phase 1",
+    title: "Launch & Community Building",
+    status: "completed",
+    items: [
+      "Token Launch",
+      "Website Launch",
+      "Social Media Setup",
+      "Initial Marketing Campaign"
+    ]
   },
   {
-    id: 2,
-    name: "Happy Face",
-    description: "When the gains hit different", 
-    character: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png",
-    mood: "happy",
-    uses: 23567
+    phase: "Phase 2", 
+    title: "Exchange Listings",
+    status: "current",
+    items: [
+      "DEX Listings",
+      "CMC & CoinGecko Listing",
+      "Community Growth to 10K",
+      "First CEX Listing"
+    ]
   },
   {
-    id: 3,
-    name: "Determined Face",
-    description: "Diamond hands energy",
-    character: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png", 
-    mood: "determined",
-    uses: 18903
+    phase: "Phase 3",
+    title: "Ecosystem Development",
+    status: "upcoming",
+    items: [
+      "SMILE NFT Collection",
+      "Staking Platform",
+      "Mobile App",
+      "Major Exchange Listings"
+    ]
+  },
+  {
+    phase: "Phase 4",
+    title: "Global Expansion",
+    status: "upcoming",
+    items: [
+      "Multi-chain Bridge",
+      "Metaverse Integration",
+      "SMILE DeFi Platform",
+      "1 Million Holders"
+    ]
   }
+];
+
+export const features = [
+  {
+    title: "Auto-Burn Mechanism",
+    description: "Every transaction burns tokens, making SMILE deflationary",
+    icon: "🔥"
+  },
+  {
+    title: "Community Rewards",
+    description: "Holders earn rewards through our unique happiness algorithm",
+    icon: "🎁"
+  },
+  {
+    title: "Meme Power",
+    description: "Powered by pure meme energy and community love",
+    icon: "⚡"
+  },
+  {
+    title: "Diamond Hands Bonus",
+    description: "Long-term holders get exclusive benefits and airdrops",
+    icon: "💎"
+  }
+];
+
+export const teamMembers = [
+  {
+    name: "Smiley Sam",
+    role: "Founder & CEO",
+    bio: "Crypto enthusiast since 2010, meme lord extraordinaire",
+    avatar: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
+  },
+  {
+    name: "Happy Hannah",
+    role: "Marketing Director", 
+    bio: "Social media guru, community builder, happiness spreader",
+    avatar: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
+  },
+  {
+    name: "Jolly Joe",
+    role: "Lead Developer",
+    bio: "Blockchain wizard, smart contract architect, coffee addict",
+    avatar: "https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
+  }
+];
+
+export const socialLinks = [
+  { platform: "Twitter", url: "https://twitter.com/smiletoken", followers: "50.2K" },
+  { platform: "Telegram", url: "https://t.me/smiletoken", members: "25.8K" },
+  { platform: "Discord", url: "https://discord.gg/smiletoken", members: "15.3K" },
+  { platform: "Reddit", url: "https://reddit.com/r/smiletoken", members: "8.7K" }
+];
+
+export const partnerships = [
+  "CoinMarketCap",
+  "CoinGecko", 
+  "DexTools",
+  "Uniswap",
+  "PancakeSwap",
+  "Trust Wallet"
+];
+
+export const priceHistory = [
+  { date: "Jan 1", price: 0.0001 },
+  { date: "Jan 7", price: 0.00015 },
+  { date: "Jan 14", price: 0.00012 },
+  { date: "Jan 21", price: 0.00025 },
+  { date: "Jan 28", price: 0.00035 },
+  { date: "Feb 4", price: 0.00042 },
+  { date: "Today", price: 0.000421 }
 ];

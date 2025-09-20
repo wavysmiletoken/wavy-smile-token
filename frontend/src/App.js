@@ -4,31 +4,41 @@ import { BrowserRouter, Routes, Route, Link, useLocation } from "react-router-do
 import { Button } from "./components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "./components/ui/card";
 import { Badge } from "./components/ui/badge";
-import { Input } from "./components/ui/input";
 import { 
   TrendingUp, 
-  Sparkles, 
-  Home, 
-  Image, 
-  BarChart3, 
-  Search,
+  Copy, 
+  ExternalLink,
+  Twitter,
+  Send,
+  MessageCircle,
+  Users,
   Menu,
-  X
+  X,
+  Star,
+  Shield,
+  Zap,
+  Gift
 } from "lucide-react";
-import MemeCard from "./components/MemeCard";
-import CoinCard from "./components/CoinCard";
-import MemeGenerator from "./components/MemeGenerator";
-import { mockMemes, mockTrendingCoins, mockUser } from "./data/mock";
+import TokenStats from "./components/TokenStats";
+import Tokenomics from "./components/Tokenomics";
+import Roadmap from "./components/Roadmap";
+import { tokenData, features, teamMembers, socialLinks, partnerships } from "./data/mock";
 
 const Navigation = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
 
   const navItems = [
-    { path: '/', label: 'Feed', icon: Home },
-    { path: '/generate', label: 'Generate', icon: Image },
-    { path: '/trending', label: 'Trending', icon: BarChart3 },
+    { path: '/', label: 'Home' },
+    { path: '/buy', label: 'Buy SMILE' },
+    { path: '/tokenomics', label: 'Tokenomics' },
+    { path: '/roadmap', label: 'Roadmap' },
   ];
+
+  const copyContract = () => {
+    navigator.clipboard.writeText(tokenData.contractAddress);
+    alert('Contract address copied!');
+  };
 
   return (
     <nav className="bg-white shadow-sm border-b sticky top-0 z-50">
@@ -38,46 +48,58 @@ const Navigation = () => {
           <Link to="/" className="flex items-center space-x-3">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-r from-slate-100 to-slate-200 flex items-center justify-center p-1">
               <img 
-                src="https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
-                alt="CryptoMemes Logo"
+                src={tokenData.logo}
+                alt="SMILE Token Logo"
                 className="w-full h-full object-contain"
               />
             </div>
-            <span className="text-xl font-bold text-slate-800">CryptoMemes</span>
+            <div>
+              <span className="text-xl font-bold text-slate-800">SMILE Token</span>
+              <div className="text-xs text-slate-500">The Happiest Token</div>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6">
             {navItems.map((item) => {
-              const Icon = item.icon;
               const isActive = location.pathname === item.path;
               
               return (
                 <Link
                   key={item.path}
                   to={item.path}
-                  className={`flex items-center space-x-2 px-3 py-2 rounded-lg transition-colors ${
+                  className={`px-3 py-2 rounded-lg transition-colors font-medium ${
                     isActive 
                       ? 'bg-slate-100 text-slate-800' 
                       : 'text-slate-600 hover:text-slate-800 hover:bg-slate-50'
                   }`}
                 >
-                  <Icon className="w-4 h-4" />
-                  <span className="font-medium">{item.label}</span>
+                  {item.label}
                 </Link>
               );
             })}
           </div>
 
-          {/* Search Bar */}
+          {/* Contract Address & Buy Button */}
           <div className="hidden md:flex items-center space-x-4">
-            <div className="relative">
-              <Search className="w-4 h-4 absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400" />
-              <Input
-                placeholder="Search memes..."
-                className="pl-10 w-64 bg-slate-50 border-slate-200"
-              />
-            </div>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={copyContract}
+              className="flex items-center space-x-2 border-slate-300 text-slate-700 hover:bg-slate-50"
+            >
+              <Copy className="w-3 h-3" />
+              <span className="font-mono text-xs">
+                {tokenData.contractAddress.slice(0, 6)}...{tokenData.contractAddress.slice(-4)}
+              </span>
+            </Button>
+            
+            <Button 
+              size="sm"
+              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold"
+            >
+              Buy SMILE
+            </Button>
           </div>
 
           {/* Mobile menu button */}
@@ -96,25 +118,42 @@ const Navigation = () => {
           <div className="md:hidden py-4 border-t">
             <div className="flex flex-col space-y-2">
               {navItems.map((item) => {
-                const Icon = item.icon;
                 const isActive = location.pathname === item.path;
                 
                 return (
                   <Link
                     key={item.path}
                     to={item.path}
-                    className={`flex items-center space-x-3 px-3 py-2 rounded-lg transition-colors ${
+                    className={`px-3 py-2 rounded-lg transition-colors font-medium ${
                       isActive 
                         ? 'bg-slate-100 text-slate-800' 
                         : 'text-slate-600 hover:text-slate-800 hover:bg-slate-50'
                     }`}
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
-                    <Icon className="w-4 h-4" />
-                    <span className="font-medium">{item.label}</span>
+                    {item.label}
                   </Link>
                 );
               })}
+              
+              <div className="pt-2 space-y-2">
+                <Button
+                  variant="outline"
+                  size="sm"
+                  onClick={copyContract}
+                  className="w-full justify-start border-slate-300 text-slate-700"
+                >
+                  <Copy className="w-3 h-3 mr-2" />
+                  Copy Contract
+                </Button>
+                
+                <Button 
+                  size="sm"
+                  className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white"
+                >
+                  Buy SMILE
+                </Button>
+              </div>
             </div>
           </div>
         )}
@@ -124,141 +163,271 @@ const Navigation = () => {
 };
 
 const HomePage = () => {
-  const [memes, setMemes] = useState(mockMemes);
-
-  const handleLike = (memeId) => {
-    setMemes(prev => prev.map(meme => 
-      meme.id === memeId 
-        ? { ...meme, likes: meme.likes + 1 }
-        : meme
-    ));
-  };
-
-  const handleComment = (memeId) => {
-    alert(`Comments for meme ${memeId} (mock functionality)`);
-  };
-
-  const handleShare = (memeId) => {
-    alert(`Sharing meme ${memeId} (mock functionality)`);
-  };
-
   return (
     <div className="min-h-screen bg-slate-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        {/* Hero Section */}
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-r from-slate-100 to-slate-200 mb-6">
-            <img 
-              src="https://customer-assets.emergentagent.com/job_bf3d1feb-7f8a-4276-ab17-9f95c108993d/artifacts/wiln800q_image.png"
-              alt="CryptoMemes mascot"
-              className="w-12 h-12 object-contain"
-            />
-          </div>
-          <h1 className="text-4xl font-bold text-slate-800 mb-4">
-            Welcome to CryptoMemes
-          </h1>
-          <p className="text-xl text-slate-600 mb-8 max-w-2xl mx-auto">
-            Create, share, and discover the funniest crypto memes. 
-            Turn your trading emotions into viral content!
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button 
-              asChild
-              size="lg"
-              className="bg-slate-800 hover:bg-slate-700 text-white px-8"
-            >
-              <Link to="/generate">
-                <Sparkles className="w-5 h-5 mr-2" />
-                Create Meme
-              </Link>
-            </Button>
-            <Button 
-              asChild
-              variant="outline"
-              size="lg"
-              className="border-slate-300 text-slate-700 hover:bg-slate-50 px-8"
-            >
-              <Link to="/trending">
-                <TrendingUp className="w-5 h-5 mr-2" />
-                Trending Coins
-              </Link>
-            </Button>
-          </div>
-        </div>
-
-        {/* Stats Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-          <Card className="bg-white shadow-md border-0 rounded-xl">
-            <CardContent className="p-6 text-center">
-              <div className="text-3xl font-bold text-slate-800 mb-2">47K+</div>
-              <div className="text-slate-600">Memes Created</div>
-            </CardContent>
-          </Card>
-          <Card className="bg-white shadow-md border-0 rounded-xl">
-            <CardContent className="p-6 text-center">
-              <div className="text-3xl font-bold text-slate-800 mb-2">12.5M</div>
-              <div className="text-slate-600">Total Likes</div>
-            </CardContent>
-          </Card>
-          <Card className="bg-white shadow-md border-0 rounded-xl">
-            <CardContent className="p-6 text-center">
-              <div className="text-3xl font-bold text-slate-800 mb-2">234K</div>
-              <div className="text-slate-600">Active Users</div>
-            </CardContent>
-          </Card>
-        </div>
-
-        {/* Memes Feed */}
-        <div className="mb-8">
-          <h2 className="text-2xl font-bold text-slate-800 mb-6">Latest Memes</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {memes.map((meme) => (
-              <MemeCard
-                key={meme.id}
-                meme={meme}
-                onLike={handleLike}
-                onComment={handleComment}
-                onShare={handleShare}
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-slate-50 to-blue-50 py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <div className="inline-flex items-center justify-center w-32 h-32 rounded-full bg-white shadow-xl mb-8 p-4">
+              <img 
+                src={tokenData.logo}
+                alt="SMILE Token"
+                className="w-full h-full object-contain"
               />
+            </div>
+            
+            <h1 className="text-5xl md:text-7xl font-bold text-slate-800 mb-6">
+              SMILE Token
+            </h1>
+            
+            <p className="text-2xl text-slate-600 mb-4 max-w-3xl mx-auto">
+              {tokenData.tagline}
+            </p>
+            
+            <p className="text-lg text-slate-600 mb-12 max-w-4xl mx-auto">
+              {tokenData.description}
+            </p>
+
+            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-12">
+              <Button 
+                size="lg"
+                className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-4 text-lg font-semibold rounded-xl"
+              >
+                <TrendingUp className="w-5 h-5 mr-2" />
+                Buy SMILE Token
+              </Button>
+              
+              <Button 
+                variant="outline"
+                size="lg"
+                className="border-slate-300 text-slate-700 hover:bg-slate-50 px-8 py-4 text-lg font-semibold rounded-xl"
+              >
+                <ExternalLink className="w-5 h-5 mr-2" />
+                View Chart
+              </Button>
+            </div>
+
+            {/* Social Links */}
+            <div className="flex justify-center space-x-6">
+              {socialLinks.map((social, index) => (
+                <a
+                  key={index}
+                  href={social.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 px-4 py-2 bg-white rounded-lg shadow-md hover:shadow-lg transition-all"
+                >
+                  {social.platform === 'Twitter' && <Twitter className="w-4 h-4 text-blue-500" />}
+                  {social.platform === 'Telegram' && <Send className="w-4 h-4 text-blue-500" />}
+                  {social.platform === 'Discord' && <MessageCircle className="w-4 h-4 text-indigo-500" />}
+                  {social.platform === 'Reddit' && <Users className="w-4 h-4 text-orange-500" />}
+                  <span className="text-sm font-medium text-slate-700">{social.followers || social.members}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Token Stats */}
+      <section className="py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <TokenStats />
+        </div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-slate-800 mb-4">Why Choose SMILE?</h2>
+            <p className="text-slate-600 max-w-2xl mx-auto">
+              SMILE Token isn't just another meme coin. It's built with innovative features that reward our community.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {features.map((feature, index) => (
+              <Card key={index} className="bg-gradient-to-br from-slate-50 to-white shadow-lg border-0 rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300">
+                <CardContent className="p-6 text-center">
+                  <div className="text-4xl mb-4">{feature.icon}</div>
+                  <h3 className="text-lg font-bold text-slate-800 mb-2">{feature.title}</h3>
+                  <p className="text-sm text-slate-600">{feature.description}</p>
+                </CardContent>
+              </Card>
             ))}
           </div>
         </div>
+      </section>
+
+      {/* Partnerships */}
+      <section className="py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-slate-800 mb-4">Trusted Partners</h2>
+            <p className="text-slate-600">Listed and supported by top crypto platforms</p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+            {partnerships.map((partner, index) => (
+              <div key={index} className="flex items-center justify-center p-4 bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                <span className="font-semibold text-slate-700">{partner}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Team Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-slate-800 mb-4">Meet the Team</h2>
+            <p className="text-slate-600 max-w-2xl mx-auto">
+              Our experienced team is dedicated to making SMILE the most successful meme token in crypto.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {teamMembers.map((member, index) => (
+              <Card key={index} className="bg-white shadow-lg border-0 rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300">
+                <CardContent className="p-6 text-center">
+                  <div className="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-r from-slate-100 to-slate-200 flex items-center justify-center p-2">
+                    <img 
+                      src={member.avatar}
+                      alt={member.name}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <h3 className="text-xl font-bold text-slate-800 mb-1">{member.name}</h3>
+                  <p className="text-blue-600 font-medium mb-3">{member.role}</p>
+                  <p className="text-sm text-slate-600">{member.bio}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-r from-blue-600 to-purple-600">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-4xl font-bold text-white mb-6">
+            Ready to Join the SMILE Revolution?
+          </h2>
+          <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+            Don't miss out on the happiest investment opportunity in crypto. Buy SMILE tokens now!
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button 
+              size="lg"
+              className="bg-white text-blue-600 hover:bg-blue-50 px-8 py-4 text-lg font-semibold rounded-xl"
+            >
+              <TrendingUp className="w-5 h-5 mr-2" />
+              Buy SMILE Now
+            </Button>
+            
+            <Button 
+              variant="outline"
+              size="lg"
+              className="border-white text-white hover:bg-white hover:text-blue-600 px-8 py-4 text-lg font-semibold rounded-xl"
+            >
+              <MessageCircle className="w-5 h-5 mr-2" />
+              Join Community
+            </Button>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+const TokenomicsPage = () => {
+  return (
+    <div className="min-h-screen bg-slate-50 py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <Tokenomics />
       </div>
     </div>
   );
 };
 
-const TrendingPage = () => {
+const RoadmapPage = () => {
   return (
-    <div className="min-h-screen bg-slate-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-slate-800 mb-4">Trending Meme Coins</h1>
-          <p className="text-slate-600">
-            Track the hottest meme coins and their meme potential scores
-          </p>
+    <div className="min-h-screen bg-slate-50 py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <Roadmap />
+      </div>
+    </div>
+  );
+};
+
+const BuyPage = () => {
+  return (
+    <div className="min-h-screen bg-slate-50 py-16">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12">
+          <h1 className="text-4xl font-bold text-slate-800 mb-4">Buy SMILE Token</h1>
+          <p className="text-slate-600">Multiple ways to get your SMILE tokens</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {mockTrendingCoins.map((coin, index) => (
-            <CoinCard key={index} coin={coin} />
-          ))}
+        <div className="grid md:grid-cols-2 gap-8">
+          <Card className="bg-white shadow-lg border-0 rounded-2xl overflow-hidden">
+            <CardHeader className="bg-gradient-to-r from-blue-50 to-purple-50 border-b">
+              <CardTitle className="text-slate-800">Via DEX (Recommended)</CardTitle>
+            </CardHeader>
+            <CardContent className="p-6">
+              <div className="space-y-4">
+                <p className="text-slate-600">Trade directly on decentralized exchanges</p>
+                <div className="space-y-3">
+                  <Button className="w-full bg-pink-500 hover:bg-pink-600 text-white">
+                    Buy on Uniswap
+                  </Button>
+                  <Button className="w-full bg-yellow-500 hover:bg-yellow-600 text-white">
+                    Buy on PancakeSwap
+                  </Button>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="bg-white shadow-lg border-0 rounded-2xl overflow-hidden">
+            <CardHeader className="bg-gradient-to-r from-green-50 to-blue-50 border-b">
+              <CardTitle className="text-slate-800">Via CEX</CardTitle>
+            </CardHeader>
+            <CardContent className="p-6">
+              <div className="space-y-4">
+                <p className="text-slate-600">Buy from centralized exchanges</p>
+                <div className="space-y-3">
+                  <Button variant="outline" className="w-full" disabled>
+                    Binance (Coming Soon)
+                  </Button>
+                  <Button variant="outline" className="w-full" disabled>
+                    Coinbase (Coming Soon)
+                  </Button>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
         </div>
 
-        {/* Meme Score Explanation */}
-        <Card className="mt-8 bg-white shadow-md border-0 rounded-xl">
-          <CardHeader>
-            <CardTitle className="text-slate-800">What is Meme Score?</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <p className="text-slate-600 mb-4">
-              Our proprietary Meme Score analyzes social sentiment, community engagement, 
-              and viral potential to rate each coin's meme-ability from 0 to 100.
-            </p>
-            <div className="flex flex-wrap gap-2">
-              <Badge className="bg-emerald-100 text-emerald-700">90-100: Legendary Meme</Badge>
-              <Badge className="bg-amber-100 text-amber-700">80-89: Strong Meme</Badge>
-              <Badge className="bg-slate-100 text-slate-700">0-79: Growing Meme</Badge>
+        <Card className="mt-8 bg-white shadow-lg border-0 rounded-2xl overflow-hidden">
+          <CardContent className="p-6">
+            <h3 className="text-lg font-bold text-slate-800 mb-4">Contract Address</h3>
+            <div className="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl">
+              <code className="flex-1 font-mono text-sm text-slate-700">{tokenData.contractAddress}</code>
+              <Button 
+                size="sm" 
+                variant="outline"
+                onClick={() => {
+                  navigator.clipboard.writeText(tokenData.contractAddress);
+                  alert('Contract address copied!');
+                }}
+              >
+                <Copy className="w-4 h-4" />
+              </Button>
             </div>
           </CardContent>
         </Card>
@@ -274,8 +443,9 @@ function App() {
         <Navigation />
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/generate" element={<MemeGenerator />} />
-          <Route path="/trending" element={<TrendingPage />} />
+          <Route path="/buy" element={<BuyPage />} />
+          <Route path="/tokenomics" element={<TokenomicsPage />} />
+          <Route path="/roadmap" element={<RoadmapPage />} />
         </Routes>
       </BrowserRouter>
     </div>

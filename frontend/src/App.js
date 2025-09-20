@@ -124,17 +124,7 @@ const Navigation = () => {
                 );
               })}
               
-              <div className="pt-2 space-y-2">
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={copyContract}
-                  className="w-full justify-start border-slate-300 text-slate-700"
-                >
-                  <Copy className="w-3 h-3 mr-2" />
-                  Copy Contract
-                </Button>
-                
+              <div className="pt-2">
                 <Button 
                   size="sm"
                   className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white"

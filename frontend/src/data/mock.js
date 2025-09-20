@@ -68,24 +68,24 @@ export const roadmap = [
 
 export const features = [
   {
-    title: "Auto-Burn Mechanism",
-    description: "Every transaction burns tokens, making SMILE deflationary",
-    icon: "🔥"
+    title: "Fair Launch",
+    description: "Launched on pump.fun with zero team allocation, completely fair",
+    icon: "🚀"
   },
   {
-    title: "Community Rewards",
-    description: "Holders earn rewards through our unique happiness algorithm",
-    icon: "🎁"
+    title: "100% Community",
+    description: "No dev tokens, no team allocation - pure community ownership",
+    icon: "👥"
   },
   {
-    title: "Meme Power",
-    description: "Powered by pure meme energy and community love",
-    icon: "⚡"
+    title: "Pump.fun Verified",
+    description: "Launched through pump.fun's secure and transparent platform",
+    icon: "✅"
   },
   {
-    title: "Diamond Hands Bonus",
-    description: "Long-term holders get exclusive benefits and airdrops",
-    icon: "💎"
+    title: "Wavy Energy",
+    description: "Bringing good vibes and wavy energy to the Solana ecosystem",
+    icon: "🌊"
   }
 ];
 

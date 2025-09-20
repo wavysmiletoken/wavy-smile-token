@@ -44,7 +44,7 @@ const Tokenomics = () => {
                 </div>
                 <div className="text-right">
                   <p className="font-bold text-slate-800">{item.percentage}%</p>
-                  <p className="text-sm text-slate-600">{(100 * item.percentage / 100).toFixed(0)}B SMILE</p>
+                  <p className="text-sm text-slate-600">{item.description}</p>
                 </div>
               </div>
             ))}

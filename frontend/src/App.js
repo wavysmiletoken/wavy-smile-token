@@ -49,7 +49,7 @@ const Navigation = () => {
             <div className="w-10 h-10 rounded-xl bg-gradient-to-r from-slate-100 to-slate-200 flex items-center justify-center p-1">
               <img 
                 src={tokenData.logo}
-                alt="SMILE Token Logo"
+                alt="Wavy Smile Token Logo"
                 className="w-full h-full object-contain"
               />
             </div>

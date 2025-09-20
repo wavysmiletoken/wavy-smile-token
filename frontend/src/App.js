@@ -96,9 +96,9 @@ const Navigation = () => {
             
             <Button 
               size="sm"
-              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold"
+              className="bg-gradient-to-r from-green-600 to-blue-600 hover:from-green-700 hover:to-blue-700 text-white font-semibold"
             >
-              Buy SMILE
+              Buy WST
             </Button>
           </div>
 

@@ -186,24 +186,7 @@ const HomePage = () => {
               </Button>
             </div>
 
-            {/* Social Links */}
-            <div className="flex justify-center space-x-6">
-              {socialLinks.map((social, index) => (
-                <a
-                  key={index}
-                  href={social.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center space-x-2 px-4 py-2 bg-white rounded-lg shadow-md hover:shadow-lg transition-all"
-                >
-                  {social.platform === 'Twitter' && <Twitter className="w-4 h-4 text-blue-500" />}
-                  {social.platform === 'Telegram' && <Send className="w-4 h-4 text-blue-500" />}
-                  {social.platform === 'Discord' && <MessageCircle className="w-4 h-4 text-indigo-500" />}
-                  {social.platform === 'Reddit' && <Users className="w-4 h-4 text-orange-500" />}
-                  <span className="text-sm font-medium text-slate-700">{social.followers || social.members}</span>
-                </a>
-              ))}
-            </div>
+            {/* Social Links - Removed */}
           </div>
         </div>
       </section>
